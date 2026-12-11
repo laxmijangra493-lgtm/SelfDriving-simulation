@@ -1,3 +1,6 @@
+<img width="864" height="864" alt="image" src="https://github.com/user-attachments/assets/4d629d89-011c-4d33-a1ad-67b0aa380f97" />
+
+
 # 2D Autonomous Simulation(PPO Reinforcement Learning)
 
 A modular 2D autonomous driving simulation built from scratch using **PyTorch** and **Pygame**. An agent trained via **Proximal Policy Optimization (PPO)** learns continuous steering and throttle control in an egocentric coordinate frame to navigate a multi-lane highway and reach dynamic target checkpoints.
